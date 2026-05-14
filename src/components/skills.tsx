@@ -3,7 +3,7 @@ import { SkillProgress } from "@/components/skill-progress";
 
 export default function Skills() {
   return (
-    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto">
+    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto space-y-10 md:space-y-18">
       <h1 className="uppercase text-6xl md:text-7xl font-bold text-start md:text-center">
         My <span className="text-[#fcbc30]">Skills</span>
       </h1>

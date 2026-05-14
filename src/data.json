@@ -1,70 +1,88 @@
 {
     "name": "Mohammad Arfian",
-    "bio": "I am an active 7th semester student of the Software Engineering Technology Study Program at Banyuwangi State Polytechnic. I have developed an understanding of the basic principles of software engineering and have basic skills in software development.",
+    "bio": "Lulusan D4 Jurusan Bisnis dan Informatika dari Politeknik Negeri Banyuwangi. Memiliki pengalaman magang sebagai Front-End Developer di PT Taksu Teknologi Bali serta pengalaman pengelolaan data administrasi pada PT Bank Negara Indonesia melalui program MagangHub.",
     "first_name": "Mohammad",
     "last_name": "Arfian",
-    "age": 22,
+    "birthDate": "2002-03-22",
     "nationality": "Indonesia",
-    "location": "Banyuwangi, East Java",
-    "phone": "+6285807144234",
-    "email": "mharfian52@gmail.com",
+    "location": "Banyuwangi",
+    "phone": "085807144234",
+    "email": "mohammadarfian87@gmail.com",
     "github_handle": "mohammadarfian",
     "hobby": ["Football", "Futsal"],
     "skills": [
       {
-        "skill": "UI/UX Design",
-        "percentage": 85
-      },
-      {
-        "skill": "Design Graphic",
-        "percentage": 90
-      },
-      {
-        "skill": "Programming",
+        "skill": "Web Development",
         "percentage": 80
       },
       {
+        "skill": "UI/UX Design",
+        "percentage": 80
+      },
+      {
+        "skill": "Microsoft Office",
+        "percentage": 85
+      },
+      {
+        "skill": "Administrasi & Data Entry",
+        "percentage": 85
+      },
+      {
         "skill": "Team Work",
-        "percentage": 100
+        "percentage": 95
+      },
+      {
+        "skill": "Time Management",
+        "percentage": 95
+      },
+      {
+        "skill": "Problem Solving",
+        "percentage": 90
       }
     ],
     "experiences": [
       {
-        "year": "2021-Present",
+        "year": "2021 - 2025",
         "title": "Politeknik Negeri Banyuwangi",
-        "description": "Merupakan Mahasiswa Politeknik Negeri Banyuwangi Jurusan D-4 Teknologi Rekayasa Perangkat Lunak."
+        "description": "Jurusan D4 Bisnis dan Informatika Program Studi Teknologi Rekayasa Perangkat Lunak."
       },
       {
-        "year": "Februari - Juni 2024",
+        "year": "Oktober 2025 - April 2026",
+        "title": "PT Bank Negara Indonesia (Persero) Tbk - Administrasi (MagangHub)",
+        "description": "Mengelola data administrasi kegiatan pemasaran secara sistematis, akurat, dan terstruktur, termasuk membantu pencatatan dan pemantauan pipeline produk perbankan seperti Wondr, Agen46, QRIS, dan kartu kredit. Selain itu, mendukung aktivitas tim sales dalam proses pemasaran dan akuisisi nasabah, serta memastikan kerapian dan kelengkapan administrasi untuk menjaga kelancaran operasional."
+      },
+      {
+        "year": "Juli 2024 - Desember 2024",
+        "title": "PT Taksu Teknologi Bali - Front End Development (Magang Industri)",
+        "description": "Berkontribusi dalam pengembangan YoungMinds, sebuah platform pembelajaran daring untuk siswa SD di Singapura, dengan mengoptimalkan front-end serta menambahkan fitur baru menggunakan React.js, sekaligus terlibat dalam proses coding, debugging, code review, dan kolaborasi tim melalui Git."
+      },
+      {
+        "year": "Februari 2024 - Juni 2024",
         "title": "Kampus Mengajar 7",
         "description": "Dalam Program MBKM Kampus Mengajar ini, terdapat project konversi nilai kepada jurusan dengan membuat sebuah Website Sistem Buku Tamu Sekolah untuk pengelolaan data tamu yang datang ke sekolah dan memudahkan pencarian data."
       },
       {
-        "year": "Agustus - Desember 2023",
+        "year": "Agustus 2023 - Desember 2023",
         "title": "Wirausaha Merdeka Pens",
         "description": "Mengikuti program pelatihan Wirausaha Merdeka dari Kemendikbud terdapat project konversi nilai kepada jurusan dengan membuat Website Company Profil Potretin.id untuk penyedia jasa pemotretan foto produk."
-      },
-      {
-        "year": "2022",
-        "title": "Keikutsertaan Pekan Olahraga Provinsi (PORPROV) Jawa Timur Cabang Futsal",
-        "description": "Mengikuti Pekan Olahraga Provinsi (Porprov) Jawa Timur dalam cabang olahraga futsal mewakili Kabupaten Banyuwangi."
       }
     ],
     "projects": [
       {
+        "imageUrl": "/images/ta.png",
+        "title": "Sistem Manajemen TB Zicma Dengan Integrasi POS"
+      },
+      {
         "imageUrl": "/images/1.png",
-        "title": "Sistem Informasi Gym",
-        "url": "https://www.example.com/chatbot"
+        "title": "Sistem Informasi Arista Gym"
       },
       {
         "imageUrl": "/images/2.png",
-        "title": "Potretin.id",
-        "url": "https://www.example.com/image-generator"
+        "title": "Company Profile Potretin.id"
       },
       {
         "imageUrl": "/images/3.png",
-        "title": "Aplikasi Buku Tamu Sekolah",
-        "url": "https://www.example.com/weather-app"
+        "title": "Aplikasi Buku Tamu Sekolah SMK Taruna Mandiri Srono"
       }
     ],
     "social_links": [
@@ -78,7 +96,7 @@
       },
       {
         "icon": "/images/mail2.png",
-        "url": "https://mail.google.com/mharfian"
+        "url": "https://mail.google.com/mail/u/0/#inbox?compose=new"
       }
     ]
   }

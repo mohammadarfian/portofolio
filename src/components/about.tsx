@@ -6,13 +6,13 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto">
+    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto space-y-10 md:space-y-18">
       <h1 className="uppercase text-6xl md:text-7xl font-bold text-start md:text-center">
         About <span className="text-[#fcbc30]">Me</span>
       </h1>
 
       <div className="mt-12 md:mt-32">
-        <div className="mt-8 grid grid-cols-1 xl:grid-cols-2 gap-8">
+        <div className="mt-6 grid grid-cols-1 xl:grid-cols-2 gap-8">
           <div>
             <div>
               <h2 className="uppercase font-semibold text-3xl xl:text-4xl">
@@ -36,30 +36,18 @@ export default function About() {
 
                 <div className="flex flex-col gap-1">
                   <p className="md:text-xl text-gray-400 font-semibold">
-                    Age:{" "}
-                  </p>
-                  <p className="md:text-xl text-white">{data.age} Years</p>
-                </div>
-
-                <div className="flex flex-col gap-1">
-                  <p className="md:text-xl text-gray-400 font-semibold">
-                    Nationality:{" "}
-                  </p>
-                  <p className="md:text-xl text-white">{data.nationality}</p>
-                </div>
-
-                <div className="flex flex-col gap-1">
-                  <p className="md:text-xl text-gray-400 font-semibold">
-                    Freelance:{" "}
-                  </p>
-                  <p className="md:text-xl text-green-400">Kindnesstf</p>
-                </div>
-
-                <div className="flex flex-col gap-1">
-                  <p className="md:text-xl text-gray-400 font-semibold">
                     Location:{" "}
                   </p>
                   <p className="md:text-xl text-white">{data.location}</p>
+                </div>
+
+                <div className="flex flex-col gap-1">
+                  <p className="md:text-xl text-gray-400 font-semibold">
+                    Birth Date:
+                  </p>
+                  <p className="md:text-xl text-white">
+                    {new Date(data.birthDate).toLocaleDateString("en-GB")}
+                  </p>
                 </div>
 
                 <div className="flex flex-col gap-1">
@@ -78,9 +66,9 @@ export default function About() {
 
                 <div className="flex flex-col gap-1">
                   <p className="md:text-xl text-gray-400 font-semibold">
-                    Github:{" "}
+                    Nationality:{" "}
                   </p>
-                  <p className="md:text-xl text-white">{data.github_handle}</p>
+                  <p className="md:text-xl text-white">{data.nationality}</p>
                 </div>
 
                 <div className="flex flex-col gap-1">
@@ -91,6 +79,28 @@ export default function About() {
                     {data.hobby.join(", ")}
                   </p>
                 </div>
+
+                <div className="flex flex-col gap-1">
+                  <p className="md:text-xl text-gray-400 font-semibold">
+                    Github:{" "}
+                  </p>
+                  <p className="md:text-xl text-white">{data.github_handle}</p>
+                </div>
+
+                <div className="flex flex-col gap-1">
+                  <p className="md:text-xl text-gray-400 font-semibold">
+                    Small Business:
+                  </p>
+
+                  <a
+                    href="https://www.instagram.com/kindnesstf/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="md:text-xl text-green-400 hover:underline"
+                  >
+                    Kindnesstf
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -100,7 +110,7 @@ export default function About() {
                 asChild
               >
                 <Link
-                  href="/CV Mohammad Arfian.pdf"
+                  href="/CV_Mohammad Arfian.pdf"
                   target="_blank"
                   className="flex items-center space-x-4"
                 >

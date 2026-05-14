@@ -3,7 +3,7 @@ import ProjectCard from "@/components/project-card";
 
 export default function Projects() {
   return (
-    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto">
+    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto space-y-10 md:space-y-16">
       <h1 className="uppercase text-4xl md:text-7xl font-bold text-start md:text-center">
         My <span className="text-[#fcbc30]">Projects</span>
       </h1>

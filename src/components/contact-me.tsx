@@ -6,7 +6,7 @@ import { MailIcon, MapIcon, PhoneIcon } from "lucide-react";
 
 export default function ContactMe() {
   return (
-    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto">
+    <div className="min-h-screen flex flex-col overflow-hidden p-10 max-w-7xl mx-auto space-y-10 md:space-y-16">
       <h1 className="uppercase text-4xl md:text-7xl font-bold text-start md:text-center">
         Contact <span className="text-[#fcbc30]">Me</span>
       </h1>
@@ -14,34 +14,49 @@ export default function ContactMe() {
       <div className="mt-12 md:mt-32 grid grid-cols-1 md:grid-cols-3 gap-16">
         <div>
           <h2 className="uppercase font-semibold text-3xl xl:text-4xl">
-            Don&apos;t be shy!
+            I&apos;m always open to discussion
           </h2>
           <p className="mt-2 text-lg">
-            Feel free to contact me. I am always open to discussion, happy to help.
+            Thank you for visiting.
           </p>
 
           <div className="mt-12 flex flex-col gap-8">
-            <div className="flex space-x-4">
-              <MapIcon className="size-10 mr-4 text-[#fcbc30]" />
+            {/* Location */}
+            <div className="grid grid-cols-[40px_1fr] items-start gap-4">
+              <MapIcon className="w-10 h-10 text-[#fcbc30]" />
               <div>
-                <p className="uppercase text-gray-400 text-2xl">Location</p>
-                <p className="text-lg font-semibold">{data.location}</p>
+                <p className="uppercase text-gray-400 text-2xl leading-tight">
+                  Location
+                </p>
+                <p className="text-lg font-semibold leading-snug">
+                  {data.location}
+                </p>
               </div>
             </div>
 
-            <div className="flex space-x-4">
-              <MailIcon className="size-10 mr-4 text-[#fcbc30]" />
-              <div>
-                <p className="uppercase text-gray-400 text-2xl">Email</p>
-                <p className="text-lg font-semibold">{data.email}</p>
+            {/* Email */}
+            <div className="grid grid-cols-[40px_1fr] items-start gap-4">
+              <MailIcon className="w-10 h-10 text-[#fcbc30]" />
+              <div className="min-w-0">
+                <p className="uppercase text-gray-400 text-2xl leading-tight">
+                  Email
+                </p>
+                <p className="text-lg font-semibold break-all leading-snug">
+                  {data.email}
+                </p>
               </div>
             </div>
 
-            <div className="flex space-x-4">
-              <PhoneIcon className="size-10 mr-4 text-[#fcbc30]" />
+            {/* Phone */}
+            <div className="grid grid-cols-[40px_1fr] items-start gap-4">
+              <PhoneIcon className="w-10 h-10 text-[#fcbc30]" />
               <div>
-                <p className="uppercase text-gray-400 text-2xl">Phone</p>
-                <p className="text-lg font-semibold">{data.phone}</p>
+                <p className="uppercase text-gray-400 text-2xl leading-tight">
+                  Phone
+                </p>
+                <p className="text-lg font-semibold leading-snug">
+                  {data.phone}
+                </p>
               </div>
             </div>
           </div>
